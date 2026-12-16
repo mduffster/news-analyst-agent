@@ -2,9 +2,7 @@
 
 ## Summary
 
-**KEY DEVELOPMENTS SINCE DEC 15:**
-
-Searching for today's developments...Based on my searches, I now have enough information to provide a comprehensive update.
+**Searching for developments since December 15...**Based on my searches, I can now provide the daily update for December 16, 2026.
 
 ---
 
@@ -14,130 +12,136 @@ Searching for today's developments...Based on my searches, I now have enough inf
 
 **KEY DEVELOPMENTS SINCE DEC 15:**
 
-1. **G20 CONCLUDES WITH "DORAL DECLARATION"** — G20 leaders closed their Miami summit with the Doral Declaration, saying free and safe navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to durable growth. [VERIFIED]
-2. **TWO MORE TANKERS HIT MINES (DEC 15-16)** — According to the IRGC Navy, two oil tankers caught fire after striking sea mines overnight near the Strait of Hormuz, north of the port of Khasab and east of the strait. [REPORTED]
-3. **TRUMP THREATENS NDAA VETO** — President Trump signaled Sunday that he may veto the annual defense spending bill if Congress moves to restrict U.S. military operations against Iran. [VERIFIED]
-4. **OIL PRICES STABILIZE AT ~$83-84** — Brent crude futures rose 0.9% to $83.9 per barrel after slipping to a four-month low in the previous session. [VERIFIED]
-5. **ANTI-GOVERNMENT PROTESTS CONTINUE IN ISRAEL** — Three arrested amid anti-government protest in Jerusalem; rioters said to target Arab drivers. [VERIFIED]
+1. **G20 CONCLUDES WITH NO IRAN PROGRESS** — Summit communiqué failed to mention Iran or Ukraine; Trump suggests offensive operations but no concrete action [VERIFIED]
+2. **IISS: ISRAEL LIKELY TO STRIKE IRAN AGAIN UNDER EISENKOT** — Security expert warns new PM faces "political imperative to do something" [REPORTED]
+3. **EISENKOT REJECTED US-APPROVED STRIKE PLAN** — Channel 14 reports new PM declined ready-made strike options on Dec 13 [REPORTED]
+4. **NDAA DEADLOCKED OVER IRAN WAR POWERS** — Senate GOP Leader Thune says "no path forward"; NDAA at risk for first failure in 65 years [VERIFIED]
+5. **SECOND LNG CARRIER STRUCK IN HORMUZ** — Nakilat vessel hit Dec 15; tanker transits remain at ~15% of pre-crisis levels [VERIFIED]
+6. **BRENT CRUDE REBOUNDS TO ~$84-85** — Up ~3% from Dec 15 lows despite continued Hormuz attacks [VERIFIED]
 
 ---
 
 ## Key Developments (Dec 15-16)
 
-### **G20 CONCLUDES WITH DORAL DECLARATION** [VERIFIED]
+### **G20 SUMMIT CONCLUDES WITH MINIMAL RESULTS** [VERIFIED]
 
-G20 leaders met in Miami, United States, on 14-15 December 2026 and endorsed the "Doral Declaration." At the 2026 G20 Summit, leaders discussed how to unlock economic growth, reduce regulatory burdens and energy abundance.
+A G20 summit characterized by global disunity and geopolitical disorder concluded with few tangible results and a communiqué that failed to mention the wars in Ukraine and Iran, or climate change.
 
-Key features of the declaration:
-- It was the first G20 joint declaration to omit climate change since the inaugural summit in 2008.
-- The declaration dropped language condemning the Russian invasion of Ukraine, saying only in general terms that 'resolving wars and conflicts is essential for sustained economic growth'.
-- Brazil refused to endorse the final text of the declaration, and South Africa did not participate in the summit because it did not receive an invitation from the United States.
+Three major US trading partners — Brazil, Canada, and Mexico — announced a grouping to resist American pressure, few significant steps were taken on AI guardrails, and the US president faced questions over whether he was personally profiting from hosting the summit at his golf club.
 
-**[ANALYSIS]** The Doral Declaration notably emphasizes shipping lane freedom—directly relevant to the Iran conflict—while avoiding contentious geopolitical language. President Trump touted the declaration as "a move away from climate extremism and anti-growth agendas." The emphasis on Hormuz navigation underscores the conflict's centrality to global economic concerns while avoiding direct confrontation with Iran in the communique.
+Over the course of the two-day session, not many of the leaders questioned US military might, though several suggested – elliptically – that the administration had so bungled the attack on Iran that nearly 10 months later the Strait of Hormuz is still closed, US bases in the Gulf were so damaged that the United States had to all but abandon them, and Tehran still has all the nuclear material it held before the attack.
 
----
+Despite some progress, the biggest deals did not get finalized. The United States and China did not announce an extension of the trade truce that is scheduled to expire next month.
 
-### **HORMUZ MINE INCIDENTS CONTINUE** [REPORTED]
-
-This is already the third such episode in several days: on Monday, Iranian authorities reported eight tankers that caught fire and were immobilized after striking mines in the eastern part of the strait, and a day earlier — five commercial vessels.
-
-The navy said the Strait of Hormuz remained mined and closed to vessels it considers to be violating restrictions it has imposed, despite a statement by the US Central Command to the contrary.
-
-**Running Total (Dec 13-16):** Iran now claims 15+ tanker mine incidents in four days—by far the most concentrated period of Hormuz disruption since the conflict began. CENTCOM continues to dispute these claims.
-
-**[ANALYSIS]** The escalation pattern is concerning. Iran is asserting de facto sovereignty over shipping routes while maintaining plausible deniability (blaming "unauthorized routes"). The US is claiming cleared lanes are safe. This information warfare creates dangerous ambiguity for commercial shipping decisions.
+**[ANALYSIS]** The G20 outcome confirms the pattern of rhetorical escalation without substantive action. Trump's "get Iran done" language produced no announcements. The notable subtext is growing criticism from G20 partners that the Iran war has failed to achieve objectives.
 
 ---
 
-### **TRUMP THREATENS NDAA VETO OVER IRAN RESTRICTIONS** [VERIFIED]
+### **IISS WARNS EISENKOT LIKELY TO STRIKE IRAN** [REPORTED]
 
-On Sunday, Trump was asked if he would veto the $1.15 trillion NDAA if it required congressional authorization for further military action against Iran. "Well, I think you'd have to because we may go offensive and just finish it all up," he responded.
+"Right now, we still think that the new government in Israel will look at hitting Iran at least one more time," said Mr Hokayem, one of the IISS report's authors.
 
-Senator John Thune called it his "likely assumption" that the NDAA fails if Trump won't accept Iran stipulations and that Congress lacks the votes to override a veto. "They have indicated, the White House has, that they are open to some language around offensive operations in Iran, but nothing's been worked out yet," Thune said.
+The IISS described the Iran war as a "geopolitical turning point in the Middle East", with the regime's survival and its ability to exert control over the Strait of Hormuz having "frustrated the pre-eminent global and regional military powers".
 
-The confrontation moves to the 2027 NDAA after Senate Democrats failed to attach Iran war restrictions to the continuing resolution Trump signed Saturday, which funds the government through March 19.
+However, the new Israeli Prime Minister will face considerable domestic political pressure to prove he is not soft on Iran, with what Mr Hokayem described as a "political imperative for Eisenkot to do something".
 
-**[ANALYSIS]** The NDAA standoff creates an interesting dynamic: Trump's veto threat gives him leverage, but Democrats taking control of Congress in January means the administration has limited time to pass defense authorization on favorable terms. The White House appears open to compromise ("some language") while maintaining maximum flexibility.
+**[ANALYSIS]** This IISS assessment complicates the narrative that Eisenkot represents a de-escalation. The "political imperative" framing suggests that while Eisenkot has rejected immediate strikes, domestic political dynamics may push him toward action. The 9% Israeli strike probability (Jan-Mar) may need revisiting.
 
 ---
 
-### **OIL PRICES STABILIZE AFTER FOUR-MONTH LOW** [VERIFIED]
+### **EISENKOT REJECTED READY STRIKE PLAN** [REPORTED]
 
-Over the past month, Crude Oil's price has fallen 11.26%, but it is still 36.76% higher than a year ago.
+Israel's new Prime Minister Gadi Eisenkot rejected a US-approved plan for fresh large-scale strikes on Iran, Israeli broadcaster Channel 14 reported on December 13. Eisenkot decided not to go ahead.
 
-Brent traded at $83.22 on Dec 16, down from $84.78 on Dec 14 and $90.18 on Dec 10—a decline of roughly $7/barrel in one week.
+Defence Minister Avigdor Liberman, who took office on December 10, refused even to consider the options, which had been worked on for months and included both an Israeli operation and a joint attack with the US. If confirmed, the decision is the sharpest break yet with Benjamin Netanyahu.
+
+According to the newspaper, Eisenkot and several security officials questioned whether the available intelligence justified an immediate attack, while also expressing concern that Iran could launch a preemptive strike in response to Israeli preparations.
+
+**[ANALYSIS]** This is significant: Eisenkot had a ready-made, US-approved strike plan available and declined it. His concerns about preemption risk suggest a more cautious strategic calculus than Netanyahu's approach. However, the IISS warning about "political imperative" creates tension with this decision.
+
+---
+
+### **NDAA DEADLOCKED OVER IRAN WAR POWERS** [VERIFIED]
+
+US Senate Majority Leader John Thune said on Wednesday that there did not appear to be a path toward bipartisan agreement on language to limit President Donald ‌Trump's Iran war as part of talks aimed at advancing a major defense policy bill. "We didn't find a good landing spot," Thune told reporters. "At least ‌at the moment, we don't have a path forward."
+
+The stalemate raised the possibility that Congress might not pass the NDAA for the first time in 65 years.
+
+Senate Democrats are seeking restrictions that would prevent federal funds being used for military action in or against Iran without a declaration of war or a specific authorization passed after the measure takes effect. The proposed language would allow force needed to defend the United States or an ally from an imminent attack, provided the president complied with the War Powers Resolution.
+
+**[ANALYSIS]** The NDAA deadlock is a dramatic escalation of the Congressional war powers fight. With Democrats taking control January 3, this sets up a confrontation in the new Congress. The unprecedented possibility of NDAA failure underscores how contentious the Iran war powers question has become.
+
+---
+
+### **HORMUZ MINE WARFARE CONTINUES; LNG CARRIER HIT** [VERIFIED]
+
+The Qatari LNG carrier Al Kharsaah, which was hit in the strait, continues to draw coverage; Lloyd's List reports the vessel was struck by a projectile. Seatrade Maritime News and TradeWinds News report a second Nakilat LNG carrier was struck in the strait, reported on December 15.
+
+The Strait of Hormuz remains effectively closed to commercial shipping, with IMF PortWatch recording 1 transit on December 13 against a pre-crisis baseline of 85 per day.
+
+As of 15 December 2026, hormuz.now's live status for the Strait of Hormuz is Restricted. AIS-visible commercial traffic is about 15% of normal: 14 a day over the past week, against 84.8 before the crisis.
+
+Brent crude oil was $83.01 at 09:00 UTC on Dec. 16, down 7.0% in a week. Kpler tracked just five commodity vessels crossing Hormuz on Dec. 12–13, down from 31 the previous weekend.
+
+**[ANALYSIS]** The attack on a second Qatari LNG carrier is notable—Qatar has been trying to maintain neutral positioning and commercial operations. This could accelerate Qatar-Iran tensions (tracked at 65% probability of significant deterioration).
+
+---
+
+### **OIL PRICES REBOUND FROM FOUR-MONTH LOWS** [VERIFIED]
+
+Brent rose to 85.64 USD/Bbl on December 16, 2026, up 2.96% from the previous day.
+
+Brent crude futures rose 0.9% to $83.9 per barrel, while US West Texas Intermediate (WTI) crude gained 0.7% to $76.6 per barrel.
 
 An unexpected decline in US crude inventories helped lift oil prices on Wednesday. Data from the American Petroleum Institute (API) showed that US crude stockpiles fell by 1.43 million barrels in the week ended December 11, contrary to expectations of an increase.
 
-**[ANALYSIS]** The market's continued shrug at Hormuz escalation is striking. Even with 15+ tanker incidents claimed in four days, Brent is trading near four-month lows. Markets appear to be pricing: (1) confidence in US escort operations, (2) 2027 supply surplus expectations, and (3) belief that tactical incidents won't escalate to major disruption.
+**[ANALYSIS]** The rebound from ~$83 to ~$85 reflects inventory data rather than geopolitical factors. Markets remain focused on 2027 surplus expectations rather than Hormuz risks—a continued disconnect between tactical escalation and market pricing.
 
 ---
 
-### **NETANYAHU PROTESTS CONTINUE; JERUSALEM INCIDENT** [VERIFIED]
+### **NETANYAHU PROTESTS CONTINUE; JERUSALEM CLASH DEC 15** [VERIFIED]
 
-Three arrested amid anti-government protest in Jerusalem; rioters said to target Arab drivers.
+December 15, 2026 - Right-wing activists block traffic and clash with police near the Chords Bridge at the entrance to Jerusalem during a protest against the newly formed government and its reliance on Arab-led parties.
 
-Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu's former government, faced off with riot police. Police said 30 people were arrested for disorderly conduct and assaults that injured five officers during the demonstration.
+Netanyahu has repeatedly called on his right-wing base to protest against the new government. For many people in Israel, the political character of the weekend protests echoed similar disturbances encouraged by Netanyahu against the earlier "change" government led by Yair Lapid and Naftali Bennett from 2021 to 2022.
 
-Netanyahu said in a message: "We've only just begun. Tonight begins the struggle to return the State of Israel to the Jewish people and its loyal partners."
-
-**[ANALYSIS]** The targeting of Arab drivers in Jerusalem represents a concerning escalation of rhetoric into action. Eisenkot's coalition depends on Arab party support/abstention; Netanyahu's strategy appears aimed at inflaming ethnic tensions to destabilize the government. This domestic instability could constrain Eisenkot's diplomatic flexibility on Iran.
-
----
-
-### **HOUTHI-SAUDI FIGHTING CONTINUES** [VERIFIED]
-
-On December 15, Saudi-led military coalition said it had intercepted and destroyed a ballistic missile launched by Yemen's Houthis towards the Saudi capital. Six Houthi drones intercepted in Riyadh area and west of Saudi Arabia.
-
-The Houthi movement struck the Yemeni Coast Guard Headquarters in Aden City. Saudi air defenses intercepted two Houthi missiles and two drones over Riyadh and western Saudi Arabia on December 11.
-
-Saudi media reported the Yemeni Coast Guard interdicted a US-sanctioned Iran-affiliated oil tanker bound for Houthi territory. The Houthis currently face significant fuel shortages, which hinder their combat capabilities and logistics.
-
-**[ANALYSIS]** The Houthi-Saudi conflict remains intense but contained. The interdiction of fuel shipments suggests the economic pressure campaign is constraining Houthi operations, though they maintain sufficient capability for continued attacks on Saudi targets.
-
----
-
-### **EISENKOT: NO IMMEDIATE IRAN STRIKE NEEDED** [VERIFIED — from prior reporting]
-
-Prime Minister Gadi Eisenkot left his handover meeting with his predecessor Benjamin Netanyahu unconvinced of the latter's insistence that an attack on Iran is needed immediately.
-
-Regarding Iran, Eisenkot views regime change as a welcome outcome rather than an official war objective.
-
-Deutsche Bank analysts noted that while Eisenkot was "hardly a dove on Iran," he has "counselled patience on any resumption of military action against Iran and opposes Netanyahu's ambition to topple the regime in Tehran." The change "may be less about Israel suddenly becoming soft on Iran and more about raising the bar for another major Israeli escalation, potentially giving diplomacy a little more room."
+**[ANALYSIS]** Netanyahu's protest campaign has expanded from Tel Aviv to Jerusalem. The 2021-2022 precedent is relevant: that "change government" lasted only 18 months before collapsing. However, Eisenkot's coalition structure (with UTJ support) may prove more stable.
 
 ---
 
 ## What Changed Since Dec 15
 
-| Development | Dec 15 | Dec 16 | Significance |
-|-------------|--------|--------|--------------|
-| **G20 Summit** | Ongoing | **Doral Declaration adopted** | Hormuz shipping emphasized; climate/Ukraine omitted |
-| **Hormuz mine incidents** | 8+ claimed Dec 13-14 | **+2 more Dec 15-16 (15+ total)** | Most concentrated period of mine incidents |
-| **NDAA/war powers** | House resolution passed | **Trump veto threat explicit; talks ongoing** | Key legislative battle before Jan transition |
-| **Oil prices** | Brent ~$83 | **Brent ~$83.75 (slight uptick)** | Stabilized after 4-month low |
-| **Israel protests** | Dec 13 Tel Aviv | **Dec 15-16 Jerusalem; targeting Arab drivers** | Escalation in tactics |
-| **Houthi conflict** | Ongoing | **6+ drones intercepted; fuel interdiction** | Pressure on Houthi logistics |
+| Development | Prior Status (Dec 15) | Current (Dec 16) | Significance |
+|-------------|----------------------|------------------|--------------|
+| **G20 Summit** | Ongoing, Day 2 | **Concluded; no Iran action; communiqué silent** | Summit failure to address Iran |
+| **Eisenkot-strike posture** | Rejected immediate strike | **Rejected US-approved plan (Channel 14)** | Active decision to decline ready options |
+| **IISS assessment** | N/A | **"Political imperative" for Eisenkot to strike** | Complicates de-escalation narrative |
+| **NDAA/War Powers** | Talks ongoing | **Thune: "No path forward"** | First potential NDAA failure in 65 years |
+| **LNG carriers** | 1 Qatari ship hit (Al Kharsaah) | **Second Nakilat LNG carrier struck Dec 15** | Qatar exposure increasing |
+| **Oil prices** | Brent ~$83 | **Brent ~$84-85.5** | ↑3% rebound; inventory-driven |
+| **Netanyahu protests** | Tel Aviv Dec 12-13 | **Jerusalem Dec 15** | Campaign expanding geographically |
 
 ---
 
 ## Assessment
 
-**[ANALYSIS]** Day 292 shows the conflict settling into a pattern: tactical escalation coexisting with strategic equilibrium.
+**[ANALYSIS]** Day 292 reveals a **strategic stalemate becoming institutionalized**.
 
-**Doral Declaration Significance:**
-The G20 communique's emphasis on Strait of Hormuz navigation is diplomatically significant—it signals broad international concern without directly condemning Iran. The omission of climate and Ukraine language demonstrates Trump's ability to reshape multilateral consensus, but Brazil's refusal to sign highlights limits to that influence.
+**G20 Outcome:**
+The summit's failure to produce any Iran outcome—or even mention the war in its communiqué—suggests international fatigue with the conflict. The criticism from G20 partners that the US "bungled" the Iran war, leaving Tehran with its nuclear material and the Strait still closed, represents growing skepticism about US strategy. This may create space for alternative diplomatic tracks (Iraq initiative).
 
-**Mine Warfare Intensification:**
-Iran's claimed 15+ tanker incidents in four days represents a significant uptick, yet markets remain unfazed. This disconnect suggests either: (1) markets believe US escort operations are containing damage, (2) incidents are occurring in Iranian-restricted areas that don't affect main shipping, or (3) supply surplus expectations dominate short-term disruption concerns.
+**Eisenkot's Position Clarifies:**
+Two important data points emerged:
+1. **He rejected a ready, US-approved strike plan** (Channel 14 report) — This is an active decision, not mere hesitation
+2. **IISS warns he faces "political imperative" to strike anyway** — Domestic pressure may override strategic caution
 
-**Congressional Dynamics:**
-The NDAA veto threat is tactical positioning. Senator Tim Kaine reported that the White House indicated "they don't love the [Iran] language, but they could accept it, if we do the defense investment." This suggests room for compromise, but Trump maintains leverage by keeping the veto threat alive.
+This creates a paradox: Eisenkot is more cautious than Netanyahu but faces political dynamics that may push him toward action. The IISS assessment that Israel will "hit Iran at least one more time" under Eisenkot deserves tracking.
 
-**Eisenkot Effect Confirmed:**
-Israeli media reporting confirms the new PM's patient approach on Iran. Eisenkot does not rule out military action, but Trump subsequently said the two were on the "same wavelength" regarding Iran and suggested Eisenkot could be even tougher than Netanyahu. This US-Israel alignment without immediate strike planning suggests both prefer sustained pressure over near-term escalation.
+**Congressional Deadlock:**
+The NDAA standoff is unprecedented. If Congress fails to pass the NDAA for the first time in 65 years, it would be a significant political marker of how divisive the Iran war has become. This sets up a January confrontation when Democrats take control.
 
-**Domestic Instability Risk:**
-The Jerusalem protests targeting Arab drivers mark a concerning shift from rhetoric to ethnic targeting. If this pattern continues, it could constrain Eisenkot's ability to maintain his coalition and his diplomatic flexibility—potentially creating pressure for more aggressive action to shore up domestic support.
+**Qatar Exposure:**
+Two Qatari LNG carriers hit in a week represents escalating risk to Qatar's commercial operations and neutral positioning. This may accelerate the tracked 65% probability of significant Qatar-Iran deterioration.
 
 ---
 
@@ -145,36 +149,40 @@ The Jerusalem protests targeting Arab drivers mark a concerning shift from rheto
 
 | Outcome | Prior (Dec 15) | Current | Change | Notes |
 |---------|---------------|---------|--------|-------|
-| **Negotiated ceasefire by end of 2026** | 1% | 1% | — | 15 days remain; no active negotiations |
-| **Continued war of attrition through 2027** | 92% | 92% | — | Base case intact |
-| **Major escalation (ground war/nuclear use)** | 7% | 7% | — | No new escalation indicators |
-| **Major US strike Jan-Mar** | 7% | 7% | — | Trump rhetoric unchanged; "may go offensive" |
-| **Israeli strike Jan-Mar** | 9% | 8% | ↓1% | Eisenkot handover confirms patience posture |
-| **US direct military action against Houthis** | 85% | 85% | — | Saudi-Houthi fighting continues |
-| **Iranian regime collapse by mid-2027** | 19% | 19% | — | Energy crisis continues |
-| **"Max pressure without escalation" strategy** | 95% | 95% | — | G20 declaration consistent with this approach |
-| **Qatar-Iran relations deteriorate significantly** | 65% | 65% | — | No new developments |
-| **War Powers resolution ends conflict** | <1% | <1% | — | Veto threat explicit; insufficient votes to override |
-| **Iraq summit proceeds by Jan** | 30% | 30% | — | No GCC/US response yet |
-| **NDAA passes with Iran restrictions** | — | 35% | NEW | Talks ongoing; compromise language possible |
+| **Negotiated ceasefire by end of 2026** | 1% | 1% | — | G20 produced nothing; 15 days remain |
+| **Continued war of attrition through 2027** | 92% | 92% | — | G20 non-outcome confirms stalemate |
+| **Major escalation (ground war/nuclear use)** | 7% | 7% | — | IISS warning balanced by Eisenkot's caution |
+| **Major US strike Jan-Mar** | 7% | 7% | — | No new indicators |
+| **Israeli strike Jan-Mar** | 9% | 11% | ↑2% | IISS "political imperative" warning |
+| **US direct military action against Houthis** | 85% | 85% | — | Ongoing |
+| **Iranian regime collapse by mid-2027** | 19% | 19% | — | No new indicators |
+| **"Max pressure without escalation" strategy** | 95% | 95% | — | G20 confirms rhetorical approach |
+| **Qatar-Iran relations deteriorate significantly** | 65% | 70% | ↑5% | Second LNG carrier struck |
+| **War Powers resolution ends conflict** | <1% | <1% | — | NDAA deadlock ≠ war powers success |
+| **Iraq summit proceeds by Jan** | 30% | 30% | — | No new developments |
+| **NDAA passes this Congress** | 85% | 65% | ↓20% | Thune: "no path forward" |
 
 **Key Probability Shifts:**
-- **Israeli strike Jan-Mar down to 8%** — Eisenkot's patient posture confirmed through handover reporting
-- **New tracker: NDAA with Iran restrictions at 35%** — White House signals openness to "some language"; compromise possible before Democratic Congress takes over
+- **Israeli strike Jan-Mar up to 11%** — IISS "political imperative" warning; Eisenkot faces pressure
+- **Qatar-Iran deterioration up to 70%** — Second LNG carrier attacked
+- **NDAA passage down to 65%** — Thune says no bipartisan agreement achievable
+
+**New Watch Item:**
+- **US-China trade truce expiration** — Not extended at G20; expires in January; could affect Iran cooperation
 
 ---
 
 ## Watch Items (Next 24-72 Hours)
 
-1. **NDAA negotiations** — Can Congress reach deal before Christmas recess?
-2. **Hormuz mine incidents** — Pattern continuing? Any independent verification?
-3. **GCC response to Iraq initiative** — Saudi, UAE positions critical
-4. **Israel protests** — Further escalation? Arab community response?
-5. **US energy concerns** — Brent below $85 despite 15+ tanker incidents?
-6. **Eisenkot-Trump call** — Direct communication timeline?
-7. **Senate War Powers** — Any movement before year-end recess?
+1. **Israeli security cabinet** — Any meetings or statements on Iran policy?
+2. **NDAA negotiations** — Does Congress find path forward before recess?
+3. **Qatar response** — Any statement on second LNG carrier attack?
+4. **Hormuz transits** — Have Dec 15-16 attacks further reduced traffic?
+5. **Trump post-G20** — Any Iran-specific announcements?
+6. **Iraq initiative** — GCC responses to January summit proposal?
+7. **Oil price direction** — Does rebound hold or resume decline?
 
 ---
 
 ### Sources Consulted
-Al Jazeera, Anadolu Agency, BBC, Bloomberg, Breitbart, CBS News, CFR, CNBC, Denver Gazette, EU Council, Garowe Online, Gulf News, HDFC Sky, Investing.com, Iran International, Iraqi News, JINSA, Khaleej Times, Kyunghyang Shinmun, Long War Journal, Modern Diplomacy, NBC News, NewsNation, Political.org, Reuters (via multiple outlets), RTE, The Hill, The National (UAE), Times of Israel, Trading Economics, US News, Wikipedia
+Al Jazeera, Antigua News, CBS News, Channel 14 (Israel), Deal Plexus, Gulf News, HDFC Sky, Hormuz.now, Inkl, Investing.com, Iranian media, Irish Times, Kalshi, Latin Times, Lloyd's List, Middle East Eye, NBC News, Outlook India, RFE/RL, Reuters, Seatrade Maritime News, Semafor, Straits.live, The Hill, The National (UAE), Times of Israel, Trading Economics, TradeWinds News, VIN News, WIFC, Windward Insights, WSWS, Yahoo News, Wikipedia

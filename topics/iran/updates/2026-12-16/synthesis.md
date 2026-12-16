@@ -1,148 +1,132 @@
-# US-Israel-Iran Conflict: G20 Doral Declaration Endorses Hormuz Navigation; Maritime Mine Warfare Intensifies
+# US-Israel-Iran Conflict: Tanker Sunk Off Djibouti as Iran Threatens Preemptive Strikes on US Vessels; Eisenkot's Strike Rejection Confirmed
 
 ## December 16, 2026 — Day 292
 
-**Assessment:** The G20 summit concluded with the Doral Declaration explicitly backing safe navigation through the Strait of Hormuz, Bab al-Mandab, and Black Sea—a significant multilateral signal as Iran claims 15+ tanker mine incidents since December 13. The verified damage to three Qatari LNG carriers in 45 days, including Al Kharsaah on December 14, represents a meaningful escalation in targeting high-value gas infrastructure. Nakilat's LNG carrier Al Kharsaah is the third Qatari gas tanker hit in about six weeks, following Al Mayeda on October 30 and Umm Slal on December 7. Oil markets continue to shrug off these incidents, with Brent trading near $83—its lowest level since early August—as global supply surplus expectations dominate conflict risk pricing. The Eisenkot government's formal abandonment of regime change as a policy objective, combined with Trump's NDAA veto threat, defines a strategic environment where diplomatic space exists but escalatory triggers remain active.
+**Assessment:** The most consequential developments involve a significant escalation of Iranian threats and Red Sea violence. Iran's Brigadier General Pourdastan warned of imminent "preemptive operations against US vessels," while a tanker sank off Djibouti—likely from a Houthi attack—with four crew missing. Meanwhile, the G20 summit concluded without mention of the Iran war in its communiqué, underscoring international fatigue. The NDAA deadlock over Iran war powers raises the unprecedented prospect of Congress failing to pass the defense bill for the first time in 65 years. Critically, Eisenkot's rejection of a ready, US-approved strike plan is now well-documented, though IISS analysts warn he still faces "political imperative" to strike Iran. A separate but significant incident—Israeli artillery killing four UN peacekeepers in Syria—adds diplomatic complications. Oil markets rebounded modestly despite deteriorating operational conditions.
 
 ---
 
-## 1. G20 Doral Declaration: Multilateral Signal on Maritime Chokepoints
+## 1. Iran Threatens Preemptive Strikes Against US Naval Vessels
 
-G20 leaders closed their Miami summit with the Doral Declaration, saying free and safe navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea is essential to durable growth. [VERIFIED]
+An Iranian military official warned on Wednesday that Iran could launch preemptive strikes against US naval vessels in the near future, saying Tehran would carry out offensive operations if Washington maintained its naval blockade of the country. [VERIFIED]
 
-The declaration voices concern over continued disruptions to energy, food, fertilizer and critical minerals supply chains, stresses that free, safe and predictable navigation through the Strait of Hormuz, the Bab al-Mandab Strait and the Black Sea is essential, and urges countries to avoid unnecessary export restrictions.
+Brigadier General Ahmadreza Pourdastan, head of the Iranian army's Strategic Studies and Research Center, said breaking the naval blockade was a policy of Iran's armed forces and that initial steps had already been taken toward implementing it. "If the enemy seeks to continue the naval blockade, we will certainly organize offensive operations, and preemptive operations against US vessels may take place in the near future," he said.
 
-In its energy section, the declaration says safe navigation and transit passage through international waterways, and the security of critical infrastructure, are "essential to global economic stability and energy security." It adds that the safety of seafarers is vital to the uninterrupted flow of energy, and it refers to "the significant effects of current global energy disruptions in 2026."
+Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the General Staff of the Armed Forces had issued the first order aimed at breaking the US naval blockade of Iranian ports. "We will strike their vessels without a doubt," Rezaei said.
 
-G20 leaders adopted a final statement called the Doral Declaration covering the private sector, artificial intelligence, deregulation and energy, while omitting Ukraine and climate change. The White House published the Doral Declaration as the 21st G20 leaders' summit closed in Miami, with Brazil absent from the list of endorsements.
+The US has cut off access to Iran's southern ports as part of efforts to asphyxiate Tehran's economy and pressure the regime into conceding to Washington's demands. The blockade has led to a collapse in Iran's oil exports, with US officials saying that the country will receive no income from crude by the end of the year.
 
-A later section on energy says safe transit through international waterways and the security of critical infrastructure are essential to economic stability. The text names no government or armed group as responsible for the disruption and sets out no mechanism to secure the routes.
+CENTCOM chief Admiral Brad Cooper said last week that the blockade had deprived Iran of more than $35 billion in oil revenue.
 
-**Analysis:** The Doral Declaration represents the most significant multilateral statement on Hormuz navigation since the conflict began. By explicitly linking free passage through the strait to "durable growth," 19 G20 signatories have elevated shipping lane security to a core economic priority—though the declaration notably avoids naming Iran or establishing enforcement mechanisms. The omission of climate change and Ukraine language demonstrates Trump's ability to reshape multilateral consensus, while Brazil's refusal to sign highlights the limits of that influence. The declaration's diplomatic significance lies in its implicit warning to Tehran that sustained maritime disruption risks broader international response, even as it offers no concrete deterrent.
-
----
-
-## 2. Hormuz Maritime Attacks Surge: 15+ Iranian Claims in Four Days
-
-The weekend of December 13-16 produced the most concentrated period of maritime incidents since the conflict began, though the fundamental attribution dispute between Iran and CENTCOM persists. [CONFLICTING]
-
-The navy of Iran's Islamic Revolutionary Guard Corps (IRGC) said Tuesday that two "violating" tankers exploded and caught fire in the Strait of Hormuz the previous night after hitting naval mines. One of the vessels struck mines north of Oman's port of Khasab, and the other east of the waterway.
-
-A sixth oil tanker transiting the Strait of Hormuz allegedly struck a naval mine and exploded, according to the Iranian Navy. According to the Iranian side, the vessel entered a restricted area east of the Strait of Hormuz with its positioning systems switched off, before an explosion occurred. Meanwhile, the U.S. Central Command (CENTCOM) has rejected Iran's claims that vessels struck naval mines while passing through the strait. "No vessel traveling along internationally recognized shipping lanes in the Strait of Hormuz has struck a naval mine or exploded," CENTCOM stated.
-
-The Strait of Hormuz remains effectively closed to commercial traffic, with IMF PortWatch recording 1 transit on December 13 against a pre-crisis baseline of 85 per day.
-
-Iran's Revolutionary Guard claimed, in a report first carried on December 14, that two tankers struck naval mines in the strait; a separate claim, first carried on December 15, asserts six tankers were hit by mines and ablaze, without linking the figure to the earlier two.
-
-No maritime authority has confirmed any mine strike.
-
-**Running Total:** Iran now claims approximately 15+ tanker mine incidents across December 13-16—the most concentrated period of claimed maritime disruption since the conflict began in February. CENTCOM continues to deny any mine strikes in internationally recognized shipping lanes.
-
-**Analysis:** The gap between Iranian and American accounts continues to reflect both information warfare and geographic complexity. Iran frames incidents as occurring in "unauthorized" or "restricted" zones outside internationally recognized traffic lanes—areas where CENTCOM's denial would technically be accurate. The critical analytical question is whether Iran has established de facto control over certain Hormuz approaches through mine warfare, forcing commercial traffic into US-escorted corridors. The collapse in transit counts—from 85 daily pre-crisis to effectively 1 on December 13—suggests the commercial shipping industry is treating the entire area as high-risk regardless of which side's claims are accurate.
+**Analysis:** This is the most explicit Iranian threat against US vessels since the conflict began. The combination of Rezaei's claim that orders have been issued and Pourdastan's warning of "preemptive operations in the near future" represents a qualitative escalation in rhetoric. While Iranian threats have often exceeded actions, the specificity of these statements—and their coordination across the SNSC Secretary and Army's strategic planning chief—suggests serious deliberation. The timing aligns with the Trump administration's December deadline for eliminating Iran's remaining oil income, suggesting Tehran views direct action as increasingly necessary.
 
 ---
 
-## 3. Qatari LNG Fleet Under Sustained Attack
+## 2. Tanker Sinks Off Djibouti; Four Crew Missing in Likely Houthi Attack
 
-The verified damage to three Nakilat LNG carriers in 45 days represents the most consequential pattern in maritime targeting. [VERIFIED - OFFICIAL]
+A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations said. [VERIFIED]
 
-Qatar Gas Transport Company, known as Nakilat, said its jointly owned carrier Al Kharsaah was hit on Monday and that none of the crew members on board were injured. The vessel was damaged, and assessments of the full extent of the damage and of any pollution or environmental impact were ongoing.
+UKMTO said a verified source confirmed the attack approximately 33 nautical miles northeast off the coast of Djibouti. Its warning listed the incident time as 1337 UTC on December 16. The projectile caused major damage, resulting in "multiple casualties and the tanker being sunk," according to UKMTO Warning 250-26.
 
-The Al Kharsaah is a 217,000-cubic-meter Q-Flex carrier. Separately, the UK Maritime Trade Operations center said an outbound LNG tanker was struck by an unidentified projectile on Monday about 11 nautical miles west of Khasab, Oman, causing an engine-room fire, with the crew safe.
+Of the 23 crew members onboard, 19 were rescued by a sailing yacht whose Master witnessed the attack. An unknown projectile sank a tanker off Djibouti on Wednesday and caused an unspecified number of casualties, the maritime agency UKMTO said, with a maritime intelligence firm telling AFP the attack was "likely" launched by Yemen's Iran-backed Houthis.
 
-Qatar Gas Transport Company (Nakilat) reported that its jointly owned LNG carrier Al Kharsaah was hit in the Strait of Hormuz by an unidentified object on 14 December 2026. On The Edge's arithmetic, it is the third such incident Nakilat has reported in 45 days, after Al Mayeda on 30 October and Umm Slal on 7 December 2026.
+The target is probably the Dominica-flagged oil/products tanker *Lilac* (IMO 9411721), which is owned by the Saudi Bakri Group, according to Orbital Risk Intelligence. [REPORTED]
 
-Qatar's foreign ministry blamed Iran for the attack on Umm Slal, calling it a hostile act that violated international law and threatened shipping and energy supplies.
+Baghdad and the UKMTO also report vessels were struck off the coasts of Saudi Arabia and Iraq, as Iran claims four oil tankers exploded in the Strait of Hormuz.
 
-The product tanker Emirates 5 was abandoned after fire; Splash247 reports two Indian seafarers remain missing.
-
-**Analysis:** The systematic targeting of Qatari LNG infrastructure is strategically significant. Qatar has historically served as a mediator between Iran and GCC states; the sustained attacks suggest either Iran is willing to sacrifice that relationship, or hardliners within the IRGC are operating with limited coordination with diplomatic channels. The "unidentified object" language in Nakilat's statements—avoiding both "mine" and "projectile"—reflects commercial caution but also the genuine attribution ambiguity. The two missing Indian seafarers from the Emirates 5 attack represent the first potential fatalities from recent Hormuz incidents, raising the humanitarian stakes.
+**Analysis:** This is the most serious single maritime incident in months—the first confirmed tanker sinking with casualties during this phase of the conflict. The likely targeting of a Saudi-owned vessel near the Bab al-Mandeb Strait demonstrates the Houthis' growing capability and reach. Combined with vessels struck off Saudi Arabia and Iraq on the same day, the December 16 attack cluster represents significant geographic expansion of the maritime threat. The sinking confirms warnings about escalation risk in the southern Red Sea approaches.
 
 ---
 
-## 4. Trump NDAA Veto Threat Complicates Congressional War Powers
+## 3. Israeli Artillery Kills Four UN Peacekeepers in Syria
 
-President Trump signaled Sunday that he may veto the annual defense spending bill if Congress moves to restrict U.S. military operations against Iran after the House passed its fourth war powers resolution. [VERIFIED]
+Four UN peacekeepers died Wednesday from Israeli fire on a post in southern Syria, the Israeli military has confirmed. [VERIFIED]
 
-House Democrats last week introduced an amendment to the National Defense Authorization Act (NDAA) that would prohibit additional funding for the Iran conflict without congressional approval or a formal declaration of war. Four Republicans—Reps. Thomas Massie (R-Ky.), Warren Davidson (R-Ohio), Brian Fitzpatrick (R-Pa.) and Nancy Mace (R-S.C.)—joined Democrats to vote 213-208 to pass a war powers resolution directing Trump to halt U.S. military involvement in Iran unless authorized by Congress.
+The Israeli military said an artillery shell fired during a military operation in southern Syria had "inadvertently" struck a UN facility. An Israeli artillery strike on a United Nations facility in southern Syria has killed four Nepalese peacekeepers and wounded 15 others.
 
-Senator Thune called it his "likely assumption" that the NDAA fails if Trump won't accept Iran stipulations and that Congress lacks the votes to override a veto. "They have indicated, the White House has, that they are open to some language around offensive operations in Iran, but nothing's been worked out yet," Thune said.
+Israeli Prime Minister Gadi Eisenkot ordered an investigation into the strike. The Nepalese government issued a statement condemning what it called a "heinous attack," saying it was "utterly unacceptable" and "a grave violation of international law."
 
-The confrontation moves to the 2027 NDAA after Senate Democrats failed to attach Iran war restrictions to the continuing resolution Trump signed Saturday, which funds the government through March 19.
+Since the fall of longtime Syrian leader Bashar al-Assad in December 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly conduct patrols, set up checkpoints and carry out searches and raids in villages.
 
-In exchange for the Iran demands, Democrats have agreed to around $100 billion in emergency military funding pushed by Republicans and the White House as the down payment for a broader $350 billion military supplemental for items like munitions production.
-
-**Analysis:** The NDAA standoff creates a narrow window for legislative action before Democrats take control of Congress in January. Trump's veto threat gives him leverage, but the White House's signal of openness to "some language" suggests room for compromise. The critical variable is whether Democrats prioritize achieving some Iran restrictions before the transition versus holding out for stronger language when they control both chambers. The $100 billion emergency funding trade suggests a deal framework exists; the question is whether Trump accepts any meaningful constraints on offensive operations.
+**Analysis:** While not directly part of the US-Iran conflict, this incident creates significant diplomatic complications for the new Eisenkot government. The deaths of four Nepalese peacekeepers serving with UNDOF will generate international condemnation and distract from Iran policy. The incident occurs at a moment when Eisenkot is trying to restore Israel's international standing—one of his stated policy objectives. Nepal's characterization as a "heinous attack" and "grave violation" suggests potential UN Security Council discussion.
 
 ---
 
-## 5. Eisenkot Formally Drops Regime Change; Convenes First Security Cabinet
+## 4. G20 Concludes Without Mentioning Iran War
 
-New government guidelines lay out new foreign, security policy: No call for Iran regime change. [OFFICIAL]
+A G20 summit characterized by global disunity and geopolitical disorder concluded with few tangible results and a communiqué that failed to mention the wars in Ukraine and Iran, or climate change. [VERIFIED]
 
-The basic guidelines of Gadi Eisenkot's prospective government include several shifts in Israel's foreign policy, including on Iran, moving away from the outgoing government's stated goal of regime change in the Islamic Republic. Instead, the guidelines call to "act to prevent nuclear capability and remove strategic threats posed by the Iranian regime, its activities and the activities of its proxies, including Hezbollah and Hamas."
+Three major US trading partners—Brazil, Canada, and Mexico—announced a grouping to resist American pressure, few significant steps were taken on AI guardrails, and the US president faced questions over whether he was personally profiting from hosting the summit at his golf club.
 
-The new government's policy guidelines identify preventing Iran from acquiring nuclear capabilities and countering threats posed by its regional allies, including Hezbollah and Hamas, as national security priorities. Eisenkot's eight-member security cabinet, unveiled Thursday, includes Defense Minister Avigdor Liberman, Foreign Minister Yair Lapid, National Security Minister Yair Golan, former Shin Bet chief Yoram Cohen and Justice Minister Oded Forer.
+US President Donald Trump defended the war on Tuesday, telling G20 leaders that the rise in energy prices was a "small price to pay" to prevent Tehran from acquiring nuclear weapons.
 
-Israeli media reports say Gadi Eisenkot left his handover meeting with Benjamin Netanyahu unconvinced of the need for an immediate attack on Iran. Kan reported that Benjamin Netanyahu called for renewed military action against Iran at their 11 December handover. Israeli media said Eisenkot left the meeting unconvinced that an immediate strike was necessary.
+Trump said: "We'd like to get Iran done. We get Iran done, and we get Russia-Ukraine done, the world's looking pretty good."
 
-Eisenkot convened his first Security Cabinet meeting on Tuesday, December 16.
-
-**Analysis:** Eisenkot's first Security Cabinet meeting marks the operational transition of Israeli national security policy. The documented rejection of regime change as a war objective—combined with the handover disagreement with Netanyahu over immediate strike necessity—establishes meaningful policy distance from the prior government. However, the remaining objectives (preventing nuclear capability, eliminating strategic threats from proxies) still permit aggressive military action. The significance is raising thresholds and creating negotiating flexibility rather than demilitarization. Deutsche Bank's earlier assessment that Eisenkot's leadership "raises the bar for another major Israeli escalation" appears operationally accurate.
+**Analysis:** The G20's silence on Iran in its communiqué—despite the conflict being central to global energy markets—reflects international isolation of the US position and reluctance by other powers to endorse or condemn the war. The formation of a Brazil-Canada-Mexico grouping to "resist American pressure" signals broader erosion of US diplomatic influence. Trump's defense of energy price increases as "a small price to pay" is unlikely to resonate with consumer nations experiencing the costs of Strait closure.
 
 ---
 
-## 6. Oil Markets Continue to Discount Hormuz Risk
+## 5. NDAA Deadlock: Congress May Fail to Pass Defense Bill for First Time in 65 Years
 
-Global oil prices fell to a four-month low on December 15 (local time) amid concerns over a slowing global economy and shrinking crude demand. On this day, the February futures contract for Brent crude on the ICE Futures Exchange closed down $1.61 (1.90%) from the previous trading day at $83.17 per barrel. [VERIFIED]
+US Senate Majority Leader John Thune said Wednesday there is no bipartisan path to include restrictions on President Donald Trump's Iran war powers in the annual defense policy bill, citing a failure to find a "good landing spot" in negotiations. [VERIFIED]
 
-Brent crude rises 0.9% to $83.9 and WTI gains 0.7% as an unexpected US inventory decline supports prices amid 2027 supply surplus concerns. Data from the American Petroleum Institute (API) showed that US crude stockpiles fell by 1.43 million barrels in the week ended December 11, contrary to expectations of an increase.
+The talks involved Senate Democrats, Republicans, and the White House over language limiting offensive US military operations against Iran, with Democrats vowing to oppose the National Defense Authorization Act without such restrictions. The deadlock follows the House's second failure in a week to advance the legislation.
 
-Historical data shows Brent traded at $83.22 on Dec 16, 2026—down from $84.78 on Dec 14 and $90.18 on Dec 10, a decline of roughly $7/barrel in one week.
+The stalemate raises the possibility of Congress failing to pass the NDAA for the first time in 65 years. The bill authorizes a record $1.15 trillion in military spending and includes measures to tighten China's access to AI chips.
 
-Both crude benchmarks hit their lowest levels since early August. Despite persistent threats surrounding maritime transport in the Middle East, concerns over slowing global crude demand and oversupply dragged down prices.
-
-**Analysis:** The disconnect between operational escalation and market indifference remains the most striking feature of the energy landscape. Brent has declined from ~$90 on December 10 to ~$83 on December 16—a 7.8% drop during the most intensive period of claimed Hormuz incidents. Markets appear to be pricing: (1) confidence in US convoy operations maintaining global supply despite Iran's claims; (2) 2027 supply surplus expectations overwhelming near-term disruption concerns; (3) belief that neither side wants escalation severe enough to truly halt Gulf exports. This market signal may actually encourage Iranian escalation by suggesting current tactics impose insufficient costs on adversaries.
+**Analysis:** The NDAA deadlock represents unprecedented Congressional dysfunction over the Iran war. With Democrats taking control January 3, the confrontation will continue into the new Congress. The potential failure to pass the NDAA—a bill that has cleared Congress continuously since 1961—would be a historic marker of how divisive the Iran war has become. However, the practical impact is limited: existing authorities and appropriations would continue.
 
 ---
 
-## 7. Netanyahu Street Opposition Continues; Jerusalem Protests Target Arabs
+## 6. Eisenkot's Strike Rejection Confirmed; IISS Warns of "Political Imperative" for Action
 
-Right-wing activists block traffic and clash with police near the Chords Bridge at the entrance to Jerusalem during a protest against the newly formed government and its reliance on Arab-led parties, December 15, 2026. [VERIFIED]
+Israel's new Prime Minister Gadi Eisenkot rejected a US-approved plan for fresh large-scale strikes on Iran, Israeli broadcaster Channel 14 reported on December 13. Eisenkot decided not to go ahead. [REPORTED]
 
-The protest devolved into a riot and 32 people were arrested for blocking the highway and at one point, officers had to use water cannons in order to clear the road. "We have only just begun," Netanyahu posted on X following the demonstration. "Proud of the masses from the people of Israel who came today. Tonight we launch the struggle to return the State of Israel to the Jewish people and their loyal partners."
+Defence Minister Avigdor Liberman, who took office on December 10, refused even to consider the options, which had been worked on for months and included both an Israeli operation and a joint attack with the US. If confirmed, the decision is the sharpest break yet with Benjamin Netanyahu.
 
-The weekend's disturbances are the latest in what critics perceive as a concerted effort by Netanyahu to destabilise Eisenkot's coalition. For many people in Israel, the political character of the weekend protests echoed similar disturbances encouraged by Netanyahu against the earlier "change" government led by current Foreign Minister Yair Lapid and his right-wing political partner Naftali Bennett from 2021 to 2022.
+According to Channel 14, over the past week and a half, the military has presented Eisenkot with scenarios for potential new large-scale strikes against Iran "in the near future." These plans were supported by the Chief of the General Staff and were also approved by the US side, but ultimately, Eisenkot decided not to carry them out.
 
-**Analysis:** The Jerusalem protest's targeting of Arab drivers represents an escalation from rhetoric to ethnic targeting. Eisenkot's coalition depends on support or abstention from Arab parties (Ra'am, Hadash-Ta'al); Netanyahu's strategy appears designed to inflame ethnic tensions that could fracture coalition unity. The parallel to 2021-2022 tactics against the Bennett-Lapid government is explicit—Netanyahu previously succeeded in destabilizing a narrow coalition through sustained street pressure. However, the current government faces a different context: active war with Iran may create rally-around-the-flag dynamics that complicate opposition mobilization.
+According to the newspaper, Eisenkot and several security officials questioned whether the available intelligence justified an immediate attack, while also expressing concern that Iran could launch a preemptive strike in response to Israeli preparations.
 
----
+However, security analysts warn this restraint may not hold:
 
-## 8. Houthi-Saudi Fighting Remains Intense
+"Right now, we still think that the new government in Israel will look at hitting Iran at least one more time," said Emile Hokayem, one of the IISS report's authors.
 
-Yemen's Houthis said on Tuesday that they launched six major attacks on Saudi Arabia, where authorities earlier said they intercepted a missile and six drones. "Air defences intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh," coalition spokesman Turki al-Malki posted on X, after residents said they heard the sound of a large blast in the Saudi capital. [VERIFIED]
+The IISS described the Iran war as a "geopolitical turning point in the Middle East", with the regime's survival and its ability to exert control over the Strait of Hormuz having "frustrated the pre-eminent global and regional military powers".
 
-On 5 December, the Houthis launched a ballistic missile attack on the marine pier at Farasan Port in Saudi Arabia, causing limited damage and no injuries.
+Former Israeli Defense Minister Israel Katz accused Prime Minister Gadi Eisenkot Tuesday night of derailing a planned joint Israeli-American attack on Iran out of concern that a renewed war with Tehran would cost him the parliamentary support needed to form a government.
 
-On December 8, a drone strike carried out by the Houthis injured four employees at a gas station in Saudi Arabia and caused damage to a Qatari liquefied gas tanker in the Persian Gulf.
-
-The Houthis and Saudi Arabia have been exchanging heavy blows after a four-year truce collapsed earlier this year during the wider regional war triggered by US-Israeli strikes on Iran.
-
-**Analysis:** The Houthi campaign against Saudi Arabia continues at high intensity despite CENTCOM's efforts to interdict fuel shipments to Houthi-controlled areas. The December 15 six-attack claim and ongoing Riyadh intercepts demonstrate sustained Houthi capability for strategic reach even under pressure. The linkage between Qatari LNG tanker damage and Houthi operations (December 8 drone strike damaging a Qatari vessel) suggests coordination or at minimum parallel targeting of Gulf energy infrastructure.
+**Analysis:** The picture is now clearer: Eisenkot had a ready, US-approved strike plan and explicitly rejected it. His concerns about insufficient intelligence and preemption risk suggest genuine strategic caution rather than mere political calculation. However, the IISS assessment that Israel will "hit Iran at least one more time" under Eisenkot—combined with domestic political attacks from Katz—indicates Eisenkot faces pressure that may eventually force action. The IISS characterization of Iran's survival as having "frustrated the pre-eminent global and regional military powers" is a remarkable admission of strategic stalemate.
 
 ---
 
-## 9. Iran's Energy Crisis: Multiple Shutdowns Signal Systemic Failure
+## 7. Hormuz Shipping Remains Severely Restricted; Oil Rebounds Modestly
 
-Iran ordered a nationwide shutdown Wednesday as fuel shortages and a reported flu outbreak compounded the Islamic Republic's economic woes amid President Donald Trump's campaign to ratchet up pressure on Tehran. Iranian authorities declared a public holiday, shuttering government offices and ordering schools and universities to shift to online instruction. "The country is shut down," Iranian government spokeswoman Fatemeh Mohajerani said. [VERIFIED]
+As of 15 December 2026, hormuz.now's live status for the Strait of Hormuz is Restricted. AIS-visible commercial traffic is about 15% of normal: 14 a day over the past week, against 84.8 before the crisis. [VERIFIED]
 
-In December 2026, the Islamic regime ordered all universities, colleges and schools shut globally for weeks for lack of medicine during flu season, as the country handles gas and power shortages in classrooms. It ordered global countrywide government and businesses shutdown December 9, 11 until end of month to conserve energy.
+The British agency UKMTO reported that commercial shipping through the Strait of Hormuz has declined by roughly 80% compared with the pre-war level.
 
-Iran has closed government offices, schools and universities to conserve energy amid worsening natural gas shortages. War damage, chronic underinvestment and difficulties importing equipment have exacerbated Iran's energy supply deficit.
+Brent crude oil was $83.01 at 09:00 UTC on Dec. 16, down 7.0% in a week. Kpler tracked just five commodity vessels crossing Hormuz on Dec. 12–13, down from 31 the previous weekend.
 
-The Islamic republic's one-day shutdown came a day after US Treasury Secretary Scott Bessent said "the combination of our kinetic action, naval blockade, and economic onslaught has brought Iran to the brink."
+Brent rose to 85.64 USD/Bbl on December 16, 2026, up 2.96% from the previous day. Over the past month, Brent's price has fallen 8.06%, but it is still 43.49% higher than a year ago.
 
-**Analysis:** Multiple nationwide shutdowns within a week (December 9, 11, and continuing closures) reveal systemic failure that the government can no longer fully conceal. The framing as flu-related partially obscures the energy crisis reality, but extended school closures and rolling government closures indicate severity exceeding normal winter conservation measures. The acknowledgment of war damage to gas processing plants represents the clearest official linkage between US-Israeli strikes and domestic hardship. However, the regime continues to prioritize gas exports despite domestic shortages, suggesting political calculations that domestic suffering is preferable to economic collapse from lost export revenue.
+An unexpected decline in US crude inventories helped lift oil prices on Wednesday. Data from the American Petroleum Institute (API) showed that US crude stockpiles fell by 1.43 million barrels in the week ended December 11, contrary to expectations of an increase.
+
+**Analysis:** The disconnect between operational deterioration and price decline persists. Despite a tanker sinking, Iran threatening preemptive strikes, and Hormuz transits collapsing to 5 vessels on December 12-13, Brent remains around $84-85—down sharply from early December highs near $98. Markets appear to be pricing in 2027 supply surplus expectations and confidence in CENTCOM's ability to maintain minimal flows. The ~$13/barrel decline since early December suggests traders view de-escalation as more likely than further escalation.
+
+---
+
+## 8. Iraq Diplomatic Initiative Awaits GCC Response
+
+Iraq's two-track proposal—regional foreign ministers visiting Tehran and Washington, plus a GCC-Iran-Iraq security summit—remains the most comprehensive mediation framework since the conflict began. [REPORTED]
+
+Iraqi Foreign Minister Fuad Hussein announced a separate Iraqi initiative to bring together the six Gulf states, Iran and Iraq to discuss regional security.
+
+Iranian Foreign Minister Araghchi, who arrived in Baghdad on Tuesday evening on an official visit, responded positively to Iraq's eight-nation regional security proposal.
+
+The initiative could begin in January, with Iraq also proposing a separate meeting between Gulf states, Iran and Iraq to discuss regional security.
+
+**Analysis:** No new developments since December 9. The January timeline aligns with Democratic Congress taking control, creating potential convergence of diplomatic and legislative pressure. GCC responses remain the critical variable; some Gulf states (particularly UAE, repeatedly targeted by Iranian attacks) may be reluctant to participate. Iran's positive response creates asymmetric pressure on the GCC to engage or appear obstructionist.
 
 ---
 
@@ -152,30 +136,32 @@ The Islamic republic's one-day shutdown came a day after US Treasury Secretary S
 
 | Scenario | Probability | Change vs Dec 15 | Reasoning |
 |----------|-------------|------------------|-----------|
-| **Sustained operations at current baseline** | 65% | -3% | Maritime attack surge, 15+ incidents claimed, two missing seafarers increase variance; tactical intensity clearly elevated |
-| **Prolonged regional entanglement (maritime + proxies + Saudi-Houthi)** | 20% | +3% | Third Qatari LNG carrier damaged; systematic targeting of high-value gas infrastructure; Houthi-Saudi exchanges continue |
-| **Reduced intensity / partial de-escalation** | 8% | — | G20 declaration signals international concern but no mechanism; Iraq initiative timing unchanged (January) |
-| **Major escalation (renewed US/Israeli broad strikes)** | 7% | — | Eisenkot handover confirms patient posture; Trump's veto threat is about congressional politics, not operational plans |
+| **Sustained operations at current baseline** | 60% | -8% | Iran's preemptive strike threats, tanker sinking, expanded attack geography increase variance significantly |
+| **Prolonged regional entanglement (maritime + proxies + Saudi-Houthi)** | 24% | +7% | First tanker sinking; Djibouti/Bab al-Mandeb attacks; vessels struck off Saudi Arabia; conflict geography expanding |
+| **Reduced intensity / partial de-escalation** | 7% | -1% | G20 failure; Iraq initiative awaiting GCC response; no near-term mechanism |
+| **Major escalation (renewed US/Israeli broad strikes OR direct Iran-US naval engagement)** | 9% | +2% | Explicit Iranian threats against US vessels; "preemptive operations in the near future" language |
 
 **Key Probability Shifts:**
-- **Prolonged regional entanglement +3%:** The three Qatari LNG carriers damaged in 45 days, combined with the December 15-16 mine/projectile surge and two missing seafarers, demonstrates the conflict's expanding geographic and stakeholder footprint. Qatar's direct involvement (via Nakilat asset damage) complicates potential mediation roles.
-- **Sustained baseline -3%:** Increased variance from concentrated maritime attacks makes pure status quo less likely; the trajectory points toward either diplomatic breakthrough or regional spread, not stasis.
+- **Prolonged regional entanglement +7%:** The convergence of a tanker sinking off Djibouti, vessels struck off Saudi Arabia and Iraq, and Iran threatening "preemptive operations" demonstrates the conflict's geographic and intensity expansion beyond the Hormuz chokepoint.
+- **Sustained baseline -8%:** Iran's explicit threats and the tanker sinking make pure status quo less likely; either de-escalation materializes through Iraq initiative or January Congressional shift, or escalation accelerates.
+- **Major escalation +2%:** Iran's warning of imminent preemptive strikes against US vessels is the most direct escalation threat since the blockade began; probability remains capped by both sides' apparent interest in avoiding full naval engagement.
 
 ---
 
 ## What Changed Since December 15
 
-| Development | December 15 | December 16 | Significance |
-|-------------|-------------|-------------|--------------|
-| **G20 Summit** | Ongoing | **Doral Declaration adopted; Hormuz navigation emphasized** | First multilateral statement prioritizing strait safety |
-| **Hormuz mine claims** | 8+ claimed Dec 13-14 | **~15+ total Dec 13-16** | Most concentrated incident period |
-| **Qatari LNG damage** | Al Kharsaah struck | **3rd Nakilat carrier in 45 days confirmed** | Systematic targeting pattern |
-| **Missing seafarers** | — | **Emirates 5: 2 Indian crew missing** | First potential fatalities from recent Hormuz attacks |
-| **NDAA/war powers** | House resolution passed | **Veto threat explicit; compromise talks ongoing** | Key legislative battle before Democratic Congress |
-| **Oil prices** | Brent ~$83.17 | **Brent ~$83.9 (slight uptick)** | Near 4-month lows despite maritime surge |
-| **Israel protests** | Dec 13 Tel Aviv | **Dec 15 Jerusalem; targeting Arab drivers** | Escalation in tactics |
-| **Eisenkot Security Cabinet** | Coalition formed | **First meeting convened Dec 16** | Operational transition of policy |
-| **Houthi attacks** | Ongoing | **6 attacks claimed Dec 15; Riyadh intercept** | Sustained pressure on Saudi Arabia |
+| Development | Prior Status | Current Status | Significance |
+|-------------|--------------|----------------|--------------|
+| **Iran threat posture** | Tanker attacks ongoing | **"Preemptive operations against US vessels in near future"** | Most explicit threat to US Navy since conflict began |
+| **Red Sea/Bab al-Mandeb** | Elevated Houthi activity | **Tanker sunk off Djibouti; 4 crew missing** | First confirmed tanker sinking with casualties; Saudi-owned target |
+| **G20 Summit** | Underway | **Concluded; communiqué silent on Iran** | International isolation of US position |
+| **NDAA/War Powers** | Talks ongoing | **Thune: "no path forward"** | First potential NDAA failure in 65 years |
+| **Eisenkot-strike posture** | Reports of rejection | **Well-documented: rejected US-approved plan; concerned about preemption** | Clearest evidence yet of strategic caution |
+| **IISS assessment** | N/A | **Israel "will look at hitting Iran at least one more time"** | Complicates de-escalation narrative |
+| **UN peacekeepers Syria** | N/A | **4 killed by Israeli artillery** | Diplomatic complications for Eisenkot government |
+| **Hormuz transits** | ~15% of normal | **5 vessels Dec 12-13 (down from 31 prior weekend)** | Sharp deterioration amid attack surge |
+| **Oil prices** | Brent ~$83 | **Brent ~$84-85** | Modest rebound on inventory data despite operational deterioration |
+| **Iraq initiative** | Proposed Dec 9 | **Awaiting GCC response; January timeline** | No developments |
 
 ---
 
@@ -183,52 +169,39 @@ The Islamic republic's one-day shutdown came a day after US Treasury Secretary S
 
 | Signal | Implication | Timeframe |
 |--------|-------------|-----------|
-| **Independent verification of Hormuz mine strikes** | JMIC/UKMTO confirmation of mine (vs projectile) would validate Iranian claims and suggest broader mining campaign | Days |
-| **Missing seafarers from Emirates 5** | Confirmed fatalities could trigger escalatory pressure on US for stronger response | Days |
-| **Additional Qatari LNG incidents** | Fourth Nakilat carrier attack could force Doha into harder alignment, eliminating mediation option | Ongoing |
-| **NDAA compromise language** | Deal before Christmas recess would define congressional constraints on Trump's offensive options | Before Dec 23 |
+| **Any Iranian action against US naval vessel** | Pourdastan's warning of "preemptive operations" would trigger major escalation; would likely produce immediate US response | Coming days-weeks |
 | **GCC response to Iraq initiative** | Saudi, UAE buy-in required for January diplomacy; rejection forecloses near-term de-escalation | Before year-end |
-| **Oil price breach of $80** | Sustained Brent below $80 despite Hormuz attacks would signal market confidence that Gulf supply is secure | Through year-end |
-| **Netanyahu protest evolution** | Further ethnic targeting or government response to riots | Ongoing |
-| **Iran energy shutdown extensions** | Closures extending beyond December 21 would signal worsening internal crisis | Dec 21+ |
+| **Houthi claim of Djibouti tanker attack** | Would confirm expanded targeting capability and Saudi targeting; expect within 24-48h | Coming days |
+| **UN Security Council response to peacekeeper deaths** | Could generate binding resolutions or demands; tests Eisenkot's diplomatic positioning | Coming days |
+| **NDAA resolution attempt before Congress adjourns** | Will Senate try procedural workaround, or accept first NDAA failure in 65 years? | Before year-end |
+| **Trump-Eisenkot meeting scheduling** | Early meeting would signal coordination; delay suggests tension despite "same wavelength" rhetoric | Coming weeks |
+| **Additional Hormuz/Red Sea incidents** | Tanker sinking may accelerate insurance pullbacks and further reduce traffic | Ongoing |
+| **Iran energy shutdowns extended** | Do closures extend beyond December 21? Would signal worsening internal crisis | Dec 21 |
 
 ---
 
 ## Sources
 
-- Al Arabiya: [Qatari LNG tanker damaged](https://english.alarabiya.net/News/middle-east/2026/12/15/qatari-lng-tanker-damaged-after-being-struck-by-unidentified-object-in-hormuz)
-- Al Jazeera: [Iran shutdown](https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages), [Netanyahu mobilises supporters](https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot), [Houthi missile hits Riyadh tower](https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower)
-- Al-Monitor: [Attack hits Riyadh center](https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war)
-- Anadolu Agency: [Iraq diplomatic initiative](https://aa.com.tr/en/middle-east/iraq-proposes-regional-diplomatic-initiative-for-talks-with-iranian-us-leaders/4153021)
-- ANI News: [G20 Doral Declaration](https://www.aninews.in/news/world/us/g20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action20261216041309/)
-- CBS News: [Iran shutdown](https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/)
-- Daily News Egypt: [Doral Declaration shipping](https://africa.dailynewsegypt.com/g20-doral-declaration-hormuz/)
-- Defense Post: [Qatari LNG carrier struck](https://thedefensepost.com/2026/12/15/qatari-lng-carrier-struck/)
-- Denver Gazette: [Congress NDAA negotiations](https://www.denvergazette.com/2026/12/15/congress-inches-toward-defense-bill-deal-as-trump-threatens-veto/)
-- Financial Markets: [Al Kharsaah damage](https://www.financialmarkets.com/article/a-qatari-lng-carrier-was-damaged-in-hormuz-and-iran-says-it-ordered-strikes-on-u)
-- Garowe Online: [G20 Doral Declaration](https://www.garoweonline.com/en/news/world/g20-ends-with-doral-declaration-on-hormuz-bab-al-mandab-shipping)
-- GSM Global News: [G20 Declaration](https://gsmglobalnews.com/article/d20261215-rt1145-doral1.html)
-- Gulf News: [Iran challenges US blockade](https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421)
-- HDFC Sky: [Oil prices](https://hdfcsky.com/news/brent-crude-oil-price-today-december-16-2026-brent-rises-0-9percent-to-83-9-supply-glut-fears-cap-recovery)
-- Investing.com: [Brent historical data](https://www.investing.com/commodities/brent-oil-historical-data)
-- Iran International: [Navy mine claims](https://www.iranintl.com/en/202612140760), [Eisenkot Iran policy](https://www.iranintl.com/en/202612102950), [Coalition pledges](https://www.iranintl.com/en/202612096824)
-- Iraqi News: [Gulf-Iran summit initiative](https://www.iraqinews.com/iraq/iraq-unveils-eight-nation-gulf-iran-security-summit-initiative-baghdad-december-2026/)
-- Jerusalem Post: [Eisenkot Security Cabinet](https://www.jpost.com/israel-election-2026/2026-12-16/live-updates-918355)
-- Matrix News: [G20 declaration analysis](https://web.matrixnews.in/news/ru4tlyi4ntn2s/g20-declaration-backs-private-sector-and-ai-omits-ukraine-and-climate)
-- Middle East Eye: [Eisenkot nuclear pledge](https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-vows-stop-iran-acquiring-nuclear-capabilities)
-- New Arab: [Houthis six attacks](https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia)
-- NewsNation: [Trump NDAA veto](https://www.newsnationnow.com/politics/trump-says-he-may-veto-any-defense-spending-bill-with-iran-restrictions/)
-- Oil & Gas Middle East: [G20 Doral Declaration routes](https://www.oilandgasmiddleeast.com/news/g20-doral-declaration-hormuz)
-- Oil Price: [Iran energy crisis](https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html)
-- Ommcom News: [IRGC mine claims](https://ommcomnews.com/world-news/irans-irgc-says-two-violating-tankers-exploded-after-hitting-mines-in-hormuz-strait/)
-- SBS News: [Oil prices four-month low](https://news.sbs.co.kr/english/article.do?news_id=N1008894866)
-- Straits Live: [Hormuz tracker](https://straits.live/briefs/2026-12-16)
-- The Hill: [Trump NDAA veto threat](https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/)
-- The National: [Iraq initiative](https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/)
-- Times of Israel: [Netanyahu protests](https://www.timesofisrael.com/liveblog-december-16-2026/), [Eisenkot coalition Iran policy](https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/amp/)
-- Trading Economics: [Crude oil prices](https://tradingeconomics.com/commodity/crude-oil)
-- Trend.az: [Iranian navy mine claims](https://www.trend.az/world/4257704.html)
-- Wikipedia: [2026 Yemen offensives](https://en.wikipedia.org/wiki/2026_Yemen_offensives), [Iranian energy crisis](https://en.wikipedia.org/wiki/Iranian_energy_crisis), [Houthi–Saudi conflict](https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict)
-- WLOS: [Netanyahu protest riot](https://wlos.com/news/nation-world/protest-turns-to-riot-in-tel-aviv-and-netanyahu-warns-were-just-getting-started-police-officers-gadi-eisenkot-water-cannon-rrt)
-- World Today News: [Trump NDAA veto](https://www.world-today-news.com/trump-threatens-ndaa-veto-over-iran-war-funding-restrictions-calls-democrats-unpatriotic/)
-- Yahoo News: [Iran shutdown](https://www.yahoo.com/news/world/articles/iran-shuts-down-amid-energy-164431748.html)
+- Al Arabiya: [Iranian general warns of preemptive strikes](https://english.alarabiya.net/News/middle-east/2026/12/16/iranian-general-warns-of-possible-preemptive-strikes-on-us-vessels-over-blockade), [Israeli military strikes UN facility](https://english.alarabiya.net/News/middle-east/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-in-southern-syria)
+- Al Jazeera: [Iran war live blog](https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out), [Israeli fire kills UN peacekeepers](https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria)
+- Arab News: [Israeli military strike kills UN peacekeepers](https://www.arabnews.com/middle-east/israeli-military-strike-kills-4-peacekeepers-at-un-facility-in-syria-3016715), [Iranian army warns of attacks on US ships](https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708)
+- gCaptain: [Tanker sinks off Djibouti](https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/)
+- Gulf News: [Four crew missing after tanker sinks](https://gulfnews.com/world/mena/four-crew-missing-after-tanker-sinks-off-djibouti-in-likely-houthi-attack-1.500786608), [G20 summit world leaders](https://gulfnews.com/world/mena/iran-war-at-g20-where-trump-and-world-leaders-stand-1.500785190)
+- Hormuz.now: [Strait status](https://hormuz.now/faq), [Traffic data](https://hormuz.now/traffic)
+- Iran International: [Iran preemptive strikes warning](https://www.iranintl.com/en/202612163411)
+- Jerusalem Post: [IDF shell strikes UN outpost](https://www.jpost.com/middle-east/article-918425)
+- Kalshi: [Brent crude price](https://kalshi.com/markets/kxbrentd/brent-oil-daily/kxbrentd-26dec1617)
+- Maritime Executive: [Tanker sinks Red Sea](https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea)
+- News Minimalist: [NDAA Iran war powers](https://www.newsminimalist.com/articles/senate-majority-leader-sees-no-deal-on-iran-war-powers-in-defense-bill-70a7fc35)
+- Piq Markets: [Thune NDAA deadlock](https://piqmarkets.com/story/thune-sees-no-path-on-iran-war-limits-in-defense-bill-talks)
+- Semafor: [Fractured G20 concludes](https://www.semafor.com/article/12/16/2026/fractured-g20-meeting-concludes-with-few-results)
+- TASS: [Eisenkot rejects US-approved strike plan](https://tass.com/world/2234297)
+- Tehran Times: [UKMTO Hormuz traffic](https://www.tehrantimes.com/news/533048/UKMTO-Strait-of-Hormuz-traffic-remains-80-below-pre-conflict)
+- The Defense Post: [Iran orders forces to strike US warships](https://thedefensepost.com/2026/12/15/iran-strike-us-warships/)
+- The National: [Trump G20](https://www.thenationalnews.com/news/us/2026/12/14/trump-opens-g20-summit-at-miami-golf-resort-amid-iran-war-and-saudi-nuclear-deal-questions/), [IISS warns Eisenkot likely to strike Iran](https://www.thenationalnews.com/news/mena/2026/12/15/israel-likely-to-resume-iran-attacks-under-eisenkot-security-expert-warns/), [Iraq diplomatic initiative](https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/)
+- Trading Economics: [Brent crude oil](https://tradingeconomics.com/commodity/brent-crude-oil)
+- UKMTO: [Warning 250-26 Djibouti tanker](https://www.ukmto.org/)
+- VIN News: [Eisenkot refused strike plans](https://vinnews.com/2026/12/13/report-eisenkot-refused-to-review-plans-for-israeli-strike-on-iran/)
+- Wikipedia: [2026 Iran war](https://en.wikipedia.org/wiki/2026_Iran_war), [2026 US naval blockade](https://en.wikipedia.org/wiki/2026_United_States_naval_blockade_of_Iran)
+- World Israel News: [Eisenkot sacrificed strike](https://worldisraelnews.com/eisenkot-sacrificed-iran-strike-to-secure-arab-backing-says-former-defense-minister/)
+- Yahoo News: [Eisenkot rejects strike plan](https://www.yahoo.com/news/politics/articles/eisenkot-rejects-reported-us-approved-205112176.html)

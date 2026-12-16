@@ -1,49 +1,60 @@
 ## Daily incremental update — US–Israel–Iran conflict  
 **Report date:** **Wed, Dec 16, 2026 (ET)**  
-**Update window vs prior report:** **new items surfacing since Tue, Dec 15, 2026 (ET)**
+**Update window vs prior report:** **new information surfaced since Tue, Dec 15, 2026 (ET)**
 
-### 1) “Projectile” framing strengthened (incremental) via **Nakilat’s official disclosure**
-- **What changed:** Qatar’s Nakilat published an **official incident statement** confirming its jointly owned LNG carrier **Al Kharsaah** was **hit by an “unidentified object”** while transiting Hormuz on **Mon, Dec 14, 2026**. **[OFFICIAL]** ([nakilat.com](https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/?utm_source=openai))  
-- **Why it matters:** This doesn’t “prove projectile vs mine,” but it **reinforces non-mine language** from a directly affected commercial stakeholder and keeps pressure on insurers/flag states to treat the lane as **active-strike risk**, not just “mine-like hazard.” **[VERIFIED]** (company disclosure exists; interpretation is analytical) ([nakilat.com](https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/?utm_source=openai))
+### 1) Israel/UN flashpoint in Syria: **Israeli artillery hit a UN facility; fatalities reported**
+- **What changed:** Multiple outlets report the **Israeli military says an artillery shell “deviated”/was inadvertent and struck a UN facility in southern Syria** on **Dec 16**, with **UN personnel killed** (initial reports vary on the number). **[REPORTED]** ([apnews.com](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai))  
+- **What it means:** This is **not directly US–Iran kinetic escalation**, but it **raises regional escalation/miscalculation risk** at a moment when the broader theater is already highly stressed (Hormuz insecurity + blockade dynamics). It also increases the odds of **international diplomatic pressure on Israel** that could indirectly affect Israel’s bandwidth for Iran-focused operations. **[REPORTED]** ([apnews.com](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai))  
+- **Data quality note:** Casualty counts **conflict across early reporting** (AP vs other outlets). Treat numbers as provisional until UN/IDF follow-up. **[REPORTED]** ([apnews.com](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai))  
 
-### 2) A second, more consequential thread: **U.S. domestic/legal spillover — deportations to Iran proceeding amid war**
-- **What changed:** AP reports a **U.S. deportation flight to Iran** departed early **Tue, Dec 15**, carrying Iranian immigrants, after prior attempts were reportedly delayed/scuttled. **[REPORTED]** ([apnews.com](https://apnews.com/article/892fd952f446a812dcc3803155d2b98c?utm_source=openai))  
-- **Why it matters:** This is not battlefield escalation, but it’s a **new stressor on U.S.–Iran channels** (consular logistics, detainee issues, reciprocal leverage). It can become a **retaliation pretext** (Tehran messaging) or a **domestic constraint** (courts/Congress) that complicates any quiet deconfliction attempt on Hormuz. **[REPORTED]** ([apnews.com](https://apnews.com/article/892fd952f446a812dcc3803155d2b98c?utm_source=openai))
+### 2) Conflict framing hardens: AP now describes **U.S. naval blockade of Iranian ports** + Iran talk of **breaking it**
+- **What changed:** An AP roundup says the **U.S. is blockading Iranian ports to prevent oil shipments**, and cites an Iranian senior official claiming efforts are underway to **break the blockade**, while also saying Iran has **restricted passage** through Hormuz. **[REPORTED]** ([apnews.com](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai))  
+- **What it means:** If this description is accurate, it signals the confrontation is **institutionalizing into a campaign posture** (maritime denial / interdiction), not merely episodic strikes. That tends to **prolong** the conflict timeline and expands the menu of Iranian responses (asymmetric harassment at sea, proxy pressure, or attempts to impose costs on energy trade). **[REPORTED]** ([apnews.com](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai))  
 
-### 3) No clear new “big” kinetic inflection detected in open reporting in the last ~24h
-- **What changed:** I did **not** find a widely corroborated, top-tier report (e.g., Reuters/WSJ/FT/major official communiqués) of a **new major U.S./Israeli strike wave** or a **new confirmed mass-casualty proxy attack** dated **Dec 16 ET** in the search window.  
-- **What it means:** The conflict signal today is still dominated by **maritime risk management and narrative contestation** rather than a step-change in force employment.
+### 3) No clear, widely-confirmed new “named” Hormuz incident since yesterday (but watch for UKMTO/JMIC updates)
+- **What changed:** In this update window, I did **not** find a **high-confidence, primary-source** (UKMTO PDF warning / JMIC advisory) confirming a **new, distinct, named** Hormuz strike beyond the Dec 13–14 cluster already in your Dec 15 report. **[UNCONFIRMED]** (absence-of-evidence)  
+- **Why this matters:** The situation may be in a **brief information lull** rather than a real operational pause; prior patterns show **time-late reporting** is common. **[VERIFIED]** (time-late reporting pattern is documented in UKMTO warnings) ([ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?utm_source=openai#page=1))  
 
 ---
 
-## Outcome tracker — updates (only where warranted)
+## Bottom line (what changed since Dec 15)
+- The biggest new “delta” is **a UN-facility strike in southern Syria attributed by Israel to an inadvertent artillery deviation**, creating a **fresh diplomatic/escalation risk** in the wider theater. **[REPORTED]** ([apnews.com](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai))  
+- Separately, AP’s framing that the U.S. is **blockading Iranian ports** (and Iran claims it is trying to break the blockade) suggests **maritime confrontation is becoming structurally embedded**, even if today’s public reporting on Hormuz incidents is quieter. **[REPORTED]** ([apnews.com](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai))  
+
+---
+
+## Outcome tracker — probability updates (only where warranted)
 
 ### 0–60 days (through ~Feb 14, 2027)
 - **Limited U.S. engagement / taper to mostly defensive posture:** **2%** (flat)  
-- **Sustained air/sea campaign:** **63%** (flat)  
-- **Prolonged regional entanglement (shipping/energy + proxies + episodic strikes):** **34%** (flat)  
+- **Sustained air/sea campaign:** **65%** (**from 63%**, **+2pp**)  
+- **Prolonged regional entanglement (shipping/energy + proxies + episodic strikes):** **32%** (**from 34%**, **-2pp**)  
 - **Large-scale U.S. ground war in Iran:** **1%** (flat)
 
-**Why no change:** Today’s new items are **confirmatory** (Nakilat language) or **adjacent-domain** (deportations) rather than evidence of a decisive operational shift.
+**What moved (+ why):**
+- **Sustained campaign +2pp:** The **“blockade” framing** and Iran’s stated intent to **break it** (if borne out in subsequent official releases) is more consistent with a **continuing, organized maritime/air enforcement effort** than with a drift toward episodic management. **[REPORTED]** ([apnews.com](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai))  
 
 ### 2–12 months (to ~Dec 16, 2027)
 - **Limited engagement:** **6%** (flat)  
-- **Sustained air/sea campaign:** **40%** (flat)  
-- **Prolonged regional entanglement:** **52%** (flat)  
+- **Sustained air/sea campaign:** **42%** (**from 40%**, **+2pp**)  
+- **Prolonged regional entanglement:** **50%** (**from 52%**, **-2pp**)  
 - **Large-scale U.S. ground war in Iran:** **2%** (flat)
+
+**Driver:** A **maritime denial/interdiction posture** (vs. sporadic tit-for-tat) tends to create **durable operational tasking** and persistent escalation ladders, even if neither side seeks all-out war. **[REPORTED]** ([apnews.com](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai))  
 
 ---
 
 ## New outcomes to track / resolved?
 - **No outcomes resolved.**
-- **Emerging watch-item (new): “Consular/detainee/logistics spillover becomes a bargaining chip.”** Trigger would be Iranian counters (detentions, shipping leverage, or formal linkage) following U.S. deportations. **[REPORTED]** ([apnews.com](https://apnews.com/article/892fd952f446a812dcc3803155d2b98c?utm_source=openai))
+- **New watch-item to add:** **“Secondary-front escalation risk (Syria/UNDOF/UN assets) complicates deconfliction.”** Today’s UN-facility strike increases the chance of **diplomatic crises or retaliatory dynamics** that don’t map neatly onto the Hormuz-centric track but can still feed into broader escalation. **[REPORTED]** ([apnews.com](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai))  
 
----
+## What to watch next (next ~24h)
+- Any **UKMTO warning/JMIC advisory** that confirms a **new incident date (Dec 15–16)** or provides **attribution indicators** (projectile vs mine) for recent events. **[OFFICIAL]** (when issued by UKMTO/JMIC) ([ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?utm_source=openai#page=1))  
+- Any **U.S./CENTCOM** statement that clarifies whether “blockade” implies **formalized ROE/interdiction scope** vs rhetorical shorthand—this will materially affect escalation risk and partner alignment.
 
-## What I’m watching next (next 24h)
-- Any **fresh UKMTO/JMIC** product that **explicitly characterizes** the Dec 14 strikes (or adds new incidents). (Nothing new beyond what we already had surfaced in the quick scan.)  
-- Any **U.S./CENTCOM** statement that moves from general denial of mine claims to **specific attribution** for the Al Kharsaah incident (weapon type, launch area, responsible actor).
+If you want, I can format the outcome tracker into a compact table and explicitly note “day-over-day drivers” as bullets for easier diffing.
 
 ## Sources
-- [“Al Kharsaah” – vessel incident in the Strait of Hormuz - Nakilat](https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/?utm_source=openai)
-- [US government presses forward with deportations to Iran amid ongoing war](https://apnews.com/article/892fd952f446a812dcc3803155d2b98c?utm_source=openai)
+- [Israeli artillery hits a UN facility in Syria, killing 4 UN personnel](https://apnews.com/article/b49c46a551c63afd2408e6856d735e7c?utm_source=openai)
+- [Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news](https://apnews.com/article/2b4e04d7bce759427ffc5a71d3d3d979?utm_source=openai)
+- [# UKMTO WARNING](https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?utm_source=openai#page=1)
